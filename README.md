@@ -24,8 +24,8 @@ Projet web développé en HTML/CSS.
 ## Installation
 
 ```bash
-git clone [https://github.com/nathancouture1/cufHDF.git](https://github.com/nathancouture1/cufHDF.git)
-cd Code
+git clone [https://github.com/nathancouture1/SNOWRIDE.git](https://github.com/nathancouture1/SNOWRIDE.git)
+cd SNOWRIDE
 ```
 
 ## Utilisation
